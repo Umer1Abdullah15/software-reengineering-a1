@@ -1,0 +1,19 @@
+
+{"header" : {
+  "cloc_url"           : "github.com/AlDanial/cloc",
+  "cloc_version"       : "1.90",
+  "elapsed_seconds"    : 0.00823688507080078,
+  "n_files"            : 1,
+  "n_lines"            : 163,
+  "files_per_second"   : 121.405117517657,
+  "lines_per_second"   : 19789.034155378},
+"Java" :{
+  "nFiles": 1,
+  "blank": 18,
+  "comment": 67,
+  "code": 78},
+"SUM": {
+  "blank": 18,
+  "comment": 67,
+  "code": 78,
+  "nFiles": 1} }
